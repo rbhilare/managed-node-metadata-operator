@@ -1,4 +1,4 @@
-FROM quay.io/openshift/origin-operator-registry@sha256:0f30f6bdaf3453f0f73b81a2e3a783108d105e74d63ef8b1faf78c542fedd8f0
+FROM quay.io/openshift/origin-operator-registry@sha256:911d0020c93af62cd3f3c04efa2fc4cdad7ef60065cf1c5f2f5dab2bd67ce499
 
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
 LABEL operators.operatorframework.io.bundle.manifests.v1=manifests/
